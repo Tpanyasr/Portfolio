@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+section{
+  min-height: 100vh; /* Full viewport height for better distinction */
+  padding: 2rem;
+  border-bottom: 1px solid #e0e0e0; /* Subtle separator */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}

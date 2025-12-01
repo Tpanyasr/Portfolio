@@ -1,0 +1,55 @@
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.9); /* Light background for Pokemon feel */
+  border-bottom: 3px solid #000000; /* Thick black border */
+  backdrop-filter: blur(5px);
+}
+
+.navitems {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.navitems li {
+  list-style: none;
+  margin: 0 1.5rem;
+}
+
+.navitems a {
+  color: #000000; /* Black text */
+  text-decoration: none;
+  font-weight: bold;
+  font-family: 'Arial', sans-serif; /* Simple font */
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navitems a:hover {
+  color: #ff0000; /* Red on hover for Pokemon vibe */
+}
+
+.navitems a::after {
+  content: '';
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #000000; /* Black underline */
+  transition: width 0.3s ease;
+}
+
+.navitems a:hover::after {
+  width: 100%;
+}
+
+
